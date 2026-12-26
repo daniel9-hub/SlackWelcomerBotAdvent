@@ -26,12 +26,6 @@ app.message(async ({ message, say, client }) => {
 });
 
 (async () => {
-    app.event('member_joined_channel', async ({ event, say }) => {
-        console.log("JOIN EVENT RECEIVED:", event);
-        if (event.channel === process.env.CHANNEL_ID){
-            await say(`<@${event.user}> Welcome!`)
-        }
-    });
     await app.start(process.env.PORT || 3000);
     app.logger.info("Your Slack bot is running!")
 })();
