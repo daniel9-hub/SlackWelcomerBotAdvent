@@ -31,8 +31,7 @@ app.message(async ({ message, say, client }) => {
             await say(`<@${event.user}> Welcome!`);
         }
     });
-    await app.start(process.env.PORT || 3000);
-    app.logger.info("Your Slack bot is running!");
+    
 })();
 (async () => {
     await app.start(process.env.PORT || 3000);
